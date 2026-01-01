@@ -17,7 +17,7 @@ The system's core innovation is its AI integration, designed to act as a mentor 
 ##  Key Objectives
 * **Educational Value:** To foster critical thinking and problem-solving skills by preventing direct AI solutions.
 * **Scalability:** The platform is designed with scalability in mind, allowing integration with cloud-based or local AI servers (using Ollama and different LLMs).
-* **Fair Assessment:** To assist teachers in grading and question generation, ensuring consistent evaluation[cite: 24].
+* **Fair Assessment:** To assist teachers in grading and question generation, ensuring consistent evaluation.
 
 ## Group members
 Emir KARA 202011068
