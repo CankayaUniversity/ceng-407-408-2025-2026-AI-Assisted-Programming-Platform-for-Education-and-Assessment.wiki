@@ -19,6 +19,12 @@ The system's core innovation is its AI integration, designed to act as a mentor 
 * **Scalability:** The platform is designed with scalability in mind, allowing integration with cloud-based or local AI servers (using Ollama and different LLMs).
 * **Fair Assessment:** To assist teachers in grading and question generation, ensuring consistent evaluation.
 
+## Project Report
+[Ceng_408_Project_report.pdf](https://github.com/user-attachments/files/28321103/Ceng_408_Project_report.pdf)
+
+## Project Poster
+[Project_Poster](https://github.com/user-attachments/files/28321118/Abstract_20260429_162741_0000.pdf)
+
 ## Group members
 Emir KARA 202011068
 
