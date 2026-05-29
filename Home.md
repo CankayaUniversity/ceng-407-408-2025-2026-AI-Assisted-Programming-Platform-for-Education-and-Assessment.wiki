@@ -25,6 +25,9 @@ The system's core innovation is its AI integration, designed to act as a mentor 
 ## Project Poster
 [Project_Poster](https://github.com/user-attachments/files/28321118/Abstract_20260429_162741_0000.pdf)
 
+## Project Video
+[Project Youtube Video](https://www.youtube.com/watch?v=3C47I8ShDco)
+
 ## Group members
 Emir KARA 202011068
 
